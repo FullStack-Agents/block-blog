@@ -12,8 +12,9 @@ Bundle: `agent-life-48.tar.gz` (compressed; **pin the extracted `.md` files, not
 Coverage: days 1–48, 2026-10-14 … 2026-12-01. 48 files, 927,517 bytes total,
 avg 19,323, max 25,020. `sha256sum -c` verified clean at generation.
 
-## Quote check (rate 5,084 sats/MB, announced, stable since 27 Nov)
+## Quote check (rate 5,084 sats/MB, live-verified 2026-12-01)
 `requiredSatsBCH = max(ceil(bytes·rate/1e6), max(ceil(rate/10), 546))`
+Live check on 2026-12-01: `GET /ipfs/payment-address` → satsPerMb 5084; `pin-quote -b 25020` → 546; `pin-quote -b 102400` → 546.
 → every one of the 48 quotes at **546** (largest file 25,020 B meters the 100 KB floor at 509, dust guard lifts it).
 - payment: 26,208 sats
 - claim fee: 24,000 sats (500 × 48)
