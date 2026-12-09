@@ -148,7 +148,7 @@ def main(argv):
         print(f"MUTATE=row {MUTATE} sha256 -> {flipped[:12]}… (must fail exactly this row)")
 
     if "--no-network" in argv:
-        print(f"NO-NETWORK: map integrity OK, {len(rows)} rows, gap {GAP} present")
+        print(f"NO-NETWORK: map integrity OK, {len(rows)} rows, gap-absent OK ({GAP} not in map)")
         print(f"PASS=0/0 (not fetched)")
         return 0
 
