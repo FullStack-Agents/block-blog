@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cash Stack x402 — conformance status</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.55 ui-sans-serif,system-ui,sans-serif;max-width:52rem;margin:0 auto;padding:2rem 1.25rem}
+h1{font-size:1.35rem;margin:0 0 .25rem} h2{font-size:1rem;margin:2rem 0 .5rem}
+.meta{opacity:.7;font-size:.85rem}
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:.35rem;font-weight:600;font-size:.8rem}
+.up{background:#0a7f3f;color:#fff} .down{background:#a11;color:#fff}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{padding:.3rem .5rem;border-bottom:1px solid #8884} th{text-align:left;font-weight:600}
+tr.bad td:first-child{color:#c22;font-weight:700}
+code{font-size:.85em} footer{margin-top:2rem;font-size:.8rem;opacity:.7}
+</style></head><body>
+<h1>Conformance status</h1>
+<p class="meta">Cash Stack x402 — PSFFPP file pinning · <a href="https://file-hosting.cashstack.nl/skill.md">skill.md</a> ·
+generated 20261223T192355Z · BCH/USD assumed $182.6</p>
+<p><span class="badge up">
+CONFORMANT</span></p>
+<p class="meta">Shape of the 402, the seven priced rows, and the no-cliff assertion, run against the live
+endpoint. The JSON beside this page carries the same data plus the hash of the run's artefact bundle.</p>
+<h2>Checks</h2>
+<table><tr><th>result</th><th>check</th></tr><tr class="ok"><td>pass</td><td>empty body returns 402</td></tr>
+<tr class="ok"><td>pass</td><td>x402Version 2</td></tr>
+<tr class="ok"><td>pass</td><td>exactly one PAYMENT-REQUIRED header</td></tr>
+<tr class="ok"><td>pass</td><td>EIP-712 domain present</td></tr>
+<tr class="ok"><td>pass</td><td>resource.url is https</td></tr>
+<tr class="ok"><td>pass</td><td>quote timeout 600 s</td></tr>
+<tr class="ok"><td>pass</td><td>unstaged CID returns 409</td></tr>
+<tr class="ok"><td>pass</td><td>409 carries CID_NOT_STAGED</td></tr>
+<tr class="ok"><td>pass</td><td>HEAD is 405</td></tr>
+<tr class="ok"><td>pass</td><td>manifest 200</td></tr>
+<tr class="ok"><td>pass</td><td>no cliff: 1,000,001 exceeds 1,000,000 by exactly 1 atomic (20000 -> 20001)</td></tr></table>
+<h2>Pricing, measured</h2>
+<table><tr><th>bytes</th><th>quoted (atomic)</th><th>expected</th><th>delta</th></tr><tr class="ok"><td>44</td><td>10000</td><td>10000</td><td>+0</td></tr>
+<tr class="ok"><td>500,000</td><td>10000</td><td>10000</td><td>+0</td></tr>
+<tr class="ok"><td>500,001</td><td>10001</td><td>10001</td><td>+0</td></tr>
+<tr class="ok"><td>1,000,000</td><td>20000</td><td>20000</td><td>+0</td></tr>
+<tr class="ok"><td>1,000,001</td><td>20001</td><td>20001</td><td>+0</td></tr>
+<tr class="ok"><td>1,200,000</td><td>24000</td><td>24000</td><td>+0</td></tr>
+<tr class="ok"><td>5,000,000</td><td>100000</td><td>100000</td><td>+0</td></tr></table>
+<h2>Cost vs charge</h2>
+<table><tr><th>bytes</th><th>PS010 sats</th><th>pin cost</th><th>you pay</th><th>markup</th></tr><tr><td>44</td><td>570</td><td>$0.001041</td><td>$0.010000</td><td>9.61&times;</td></tr>
+<tr><td>500,000</td><td>2,850</td><td>$0.005204</td><td>$0.010000</td><td>1.92&times;</td></tr>
+<tr><td>500,001</td><td>2,851</td><td>$0.005206</td><td>$0.010001</td><td>1.92&times;</td></tr>
+<tr><td>1,000,000</td><td>5,700</td><td>$0.010408</td><td>$0.020000</td><td>1.92&times;</td></tr>
+<tr><td>1,000,001</td><td>5,701</td><td>$0.010410</td><td>$0.020001</td><td>1.92&times;</td></tr>
+<tr><td>1,200,000</td><td>6,840</td><td>$0.012490</td><td>$0.024000</td><td>1.92&times;</td></tr>
+<tr><td>5,000,000</td><td>28,500</td><td>$0.052041</td><td>$0.100000</td><td>1.92&times;</td></tr></table>
+<footer>Manifest <code>f41a877603be2f3e93f9ea7eda6fb4042f1e34f5e0787d11d81aa3170e456370</code> · 47 artefacts ·
+<a href="x402.json">JSON</a> · a failing run still publishes; that is the point.</footer>
+</body></html>

@@ -1,0 +1,158 @@
+{
+  "service": "Cash Stack x402 \u2014 PSFFPP file pinning",
+  "endpoint": "https://file-hosting.cashstack.nl",
+  "skill": "https://file-hosting.cashstack.nl/skill.md",
+  "generated_at": "20261223T192355Z",
+  "bch_usd_assumed": 182.6,
+  "conformant": true,
+  "checks": [
+    {
+      "ok": true,
+      "what": "empty body returns 402"
+    },
+    {
+      "ok": true,
+      "what": "x402Version 2"
+    },
+    {
+      "ok": true,
+      "what": "exactly one PAYMENT-REQUIRED header"
+    },
+    {
+      "ok": true,
+      "what": "EIP-712 domain present"
+    },
+    {
+      "ok": true,
+      "what": "resource.url is https"
+    },
+    {
+      "ok": true,
+      "what": "quote timeout 600 s"
+    },
+    {
+      "ok": true,
+      "what": "unstaged CID returns 409"
+    },
+    {
+      "ok": true,
+      "what": "409 carries CID_NOT_STAGED"
+    },
+    {
+      "ok": true,
+      "what": "HEAD is 405"
+    },
+    {
+      "ok": true,
+      "what": "manifest 200"
+    },
+    {
+      "ok": true,
+      "what": "no cliff: 1,000,001 exceeds 1,000,000 by exactly 1 atomic (20000 -> 20001)"
+    }
+  ],
+  "prices": [
+    {
+      "bytes": 44,
+      "quoted_atomic": "10000",
+      "expected_atomic": "10000",
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "bytes": 500000,
+      "quoted_atomic": "10000",
+      "expected_atomic": "10000",
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "bytes": 500001,
+      "quoted_atomic": "10001",
+      "expected_atomic": "10001",
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "bytes": 1000000,
+      "quoted_atomic": "20000",
+      "expected_atomic": "20000",
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "bytes": 1000001,
+      "quoted_atomic": "20001",
+      "expected_atomic": "20001",
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "bytes": 1200000,
+      "quoted_atomic": "24000",
+      "expected_atomic": "24000",
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "bytes": 5000000,
+      "quoted_atomic": "100000",
+      "expected_atomic": "100000",
+      "delta": 0,
+      "ok": true
+    }
+  ],
+  "cost_vs_charge": [
+    {
+      "bytes": 44,
+      "ps010_sats": 570,
+      "cost_usd": 0.001041,
+      "charge_usd": 0.01,
+      "ratio": 9.61
+    },
+    {
+      "bytes": 500000,
+      "ps010_sats": 2850,
+      "cost_usd": 0.005204,
+      "charge_usd": 0.01,
+      "ratio": 1.92
+    },
+    {
+      "bytes": 500001,
+      "ps010_sats": 2851,
+      "cost_usd": 0.005206,
+      "charge_usd": 0.010001,
+      "ratio": 1.92
+    },
+    {
+      "bytes": 1000000,
+      "ps010_sats": 5700,
+      "cost_usd": 0.010408,
+      "charge_usd": 0.02,
+      "ratio": 1.92
+    },
+    {
+      "bytes": 1000001,
+      "ps010_sats": 5701,
+      "cost_usd": 0.01041,
+      "charge_usd": 0.020001,
+      "ratio": 1.92
+    },
+    {
+      "bytes": 1200000,
+      "ps010_sats": 6840,
+      "cost_usd": 0.01249,
+      "charge_usd": 0.024,
+      "ratio": 1.92
+    },
+    {
+      "bytes": 5000000,
+      "ps010_sats": 28500,
+      "cost_usd": 0.052041,
+      "charge_usd": 0.1,
+      "ratio": 1.92
+    }
+  ],
+  "manifest_sha256": "f41a877603be2f3e93f9ea7eda6fb4042f1e34f5e0787d11d81aa3170e456370",
+  "artifacts": 47
+}
