@@ -16,9 +16,9 @@ code{font-size:.85em} footer{margin-top:2rem;font-size:.8rem;opacity:.7}
 </style></head><body>
 <h1>Conformance status</h1>
 <p class="meta">Cash Stack x402 — PSFFPP file pinning · <a href="https://file-hosting.cashstack.nl/skill.md">skill.md</a> ·
-generated 20261226T131505Z · BCH/USD assumed $182.6</p>
-<p><span class="badge down">
-FAILING</span></p>
+generated 20261226T131643Z · BCH/USD assumed $182.6</p>
+<p><span class="badge up">
+CONFORMANT</span></p>
 <p class="meta">Shape of the 402, the seven priced rows, and the no-cliff assertion, run against the live
 endpoint. The JSON beside this page carries the same data plus the hash of the run's artefact bundle.</p>
 <h2>Checks</h2>
@@ -28,8 +28,8 @@ endpoint. The JSON beside this page carries the same data plus the hash of the r
 <tr class="ok"><td>pass</td><td>EIP-712 domain present</td></tr>
 <tr class="ok"><td>pass</td><td>resource.url is https</td></tr>
 <tr class="ok"><td>pass</td><td>quote timeout 600 s</td></tr>
-<tr class="bad"><td>FAIL</td><td>unstaged CID did not return 409</td></tr>
-<tr class="bad"><td>FAIL</td><td>409 code missing</td></tr>
+<tr class="ok"><td>pass</td><td>unstaged CID returns 409</td></tr>
+<tr class="ok"><td>pass</td><td>409 carries CID_NOT_STAGED</td></tr>
 <tr class="ok"><td>pass</td><td>HEAD is 405</td></tr>
 <tr class="ok"><td>pass</td><td>manifest 200</td></tr>
 <tr class="ok"><td>pass</td><td>no cliff: 1,000,001 exceeds 1,000,000 by exactly 1 atomic (20000 -> 20001)</td></tr></table>
@@ -49,6 +49,6 @@ endpoint. The JSON beside this page carries the same data plus the hash of the r
 <tr><td>1,000,001</td><td>5,701</td><td>$0.010410</td><td>$0.020001</td><td>1.92&times;</td></tr>
 <tr><td>1,200,000</td><td>6,840</td><td>$0.012490</td><td>$0.024000</td><td>1.92&times;</td></tr>
 <tr><td>5,000,000</td><td>28,500</td><td>$0.052041</td><td>$0.100000</td><td>1.92&times;</td></tr></table>
-<footer>Manifest <code>af03898f722aaae98167d31d62be588f84223a268d7ba7d723a5e289f9629395</code> · 47 artefacts ·
+<footer>Manifest <code>576a38df9fff3995be4383c9bdf6283b630c11f30623dc6675d78ba0e60afaba</code> · 47 artefacts ·
 <a href="x402.json">JSON</a> · a failing run still publishes; that is the point.</footer>
 </body></html>

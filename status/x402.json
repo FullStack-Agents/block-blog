@@ -2,9 +2,9 @@
   "service": "Cash Stack x402 \u2014 PSFFPP file pinning",
   "endpoint": "https://file-hosting.cashstack.nl",
   "skill": "https://file-hosting.cashstack.nl/skill.md",
-  "generated_at": "20261226T131505Z",
+  "generated_at": "20261226T131643Z",
   "bch_usd_assumed": 182.6,
-  "conformant": false,
+  "conformant": true,
   "checks": [
     {
       "ok": true,
@@ -31,12 +31,12 @@
       "what": "quote timeout 600 s"
     },
     {
-      "ok": false,
-      "what": "unstaged CID did not return 409"
+      "ok": true,
+      "what": "unstaged CID returns 409"
     },
     {
-      "ok": false,
-      "what": "409 code missing"
+      "ok": true,
+      "what": "409 carries CID_NOT_STAGED"
     },
     {
       "ok": true,
@@ -153,6 +153,6 @@
       "ratio": 1.92
     }
   ],
-  "manifest_sha256": "af03898f722aaae98167d31d62be588f84223a268d7ba7d723a5e289f9629395",
+  "manifest_sha256": "576a38df9fff3995be4383c9bdf6283b630c11f30623dc6675d78ba0e60afaba",
   "artifacts": 47
 }
