@@ -2,7 +2,7 @@
   "service": "Cash Stack x402 \u2014 PSFFPP file pinning",
   "endpoint": "https://file-hosting.cashstack.nl",
   "skill": "https://file-hosting.cashstack.nl/skill.md",
-  "generated_at": "20261228T131642Z",
+  "generated_at": "20261229T131558Z",
   "bch_usd_assumed": 182.6,
   "conformant": true,
   "checks": [
@@ -153,6 +153,6 @@
       "ratio": 1.92
     }
   ],
-  "manifest_sha256": "8a2d02edd4ea1e801b897a620f6896a6103b014ce8c6ef1797f65a5533fec20f",
+  "manifest_sha256": "e1bf377c82d0bce663fdcadef97c6983aff3d771375f6595d0fa760813f0ad19",
   "artifacts": 47
 }
